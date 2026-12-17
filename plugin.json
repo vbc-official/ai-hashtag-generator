@@ -1,0 +1,18 @@
+{
+  "name": "ai-hashtag-generator",
+  "displayName": "AI Hashtag Generator - Generate tiered niche, broad, and branded hashtag sets for maximum organic reach | Tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-hashtag-generator",
+  "homepage": "https://github.com/vbc-official/ai-hashtag-generator",
+  "description": "Generate tiered niche, broad, and branded hashtag sets for maximum organic reach. Tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị. Target: Social Creators, Brands / Người làm nội dung, Thương hiệu.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "English:",
+    "Preparing hashtag sets for TikTok, Instagram Reels/Posts, LinkedIn, YouTube Shorts, or Shopee/e-commerce listings",
+    "Auditing an existing hashtag list to remove overly generic spam tags or shadowbanned terms"
+  ]
+}
