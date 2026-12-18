@@ -1,7 +1,7 @@
 ---
 name: ai-hashtag-generator
 description: >-
-  Use when applying AI Hashtag Generator: Generate tiered niche, broad, and branded hashtag sets for maximum organic reach. Tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị.
+  Use when you need to generate tiered niche, broad, and branded hashtag sets for maximum organic reach | Kích hoạt khi cần tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị.
 ---
 
 # AI Hashtag Generator
