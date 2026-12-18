@@ -1,12 +1,7 @@
 ---
 name: ai-hashtag-generator
-description: Generate tiered niche, broad, and branded hashtag sets for maximum organic reach. Tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị.
-metadata:
-  title: "AI Hashtag Generator"
-  group: "Global Bilingual"
-  target_users: "Social Creators, Brands / Người làm nội dung, Thương hiệu"
-  menu_categories: ["Marketing", "Writing"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Hashtag Generator: Generate tiered niche, broad, and branded hashtag sets for maximum organic reach. Tạo bộ hashtag phân tầng theo ngách, xu hướng và thương hiệu tối ưu hiển thị.
 ---
 
 # AI Hashtag Generator
